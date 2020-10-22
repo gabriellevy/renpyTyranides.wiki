@@ -1,3 +1,3 @@
 ## A faire : 
 
- * faire portrait génovore, magus, pilote (+ dignitaire impérial, prêtre ??)
+ * faire portrait magus, pilote (+ dignitaire impérial, prêtre ??)
